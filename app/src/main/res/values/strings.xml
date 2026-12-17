@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">任务闸门</string>
+    <string name="guard_label">任务闸门 · 拦截守卫</string>
+    <string name="guard_description">每天完成你设定的任务并通过 AI 验收之前，拦截其他 App。它只检测当前前台是哪个 App，不读取屏幕内容。</string>
+    <string name="submit_label">提交证据</string>
+</resources>
