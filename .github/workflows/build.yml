@@ -12,7 +12,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
-      - run: ./gradlew assembleDebug lintDebug
+      - run: chmod +x gradlew && ./gradlew assembleDebug lintDebug
       - uses: actions/upload-artifact@v4
         with:
           name: taskgate-debug-apk
